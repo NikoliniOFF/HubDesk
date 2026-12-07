@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Все программы Nikolini в одном окне: установить, включить, обновить — галочками.</b><br>
-  WinterDesk, PeekDesk, SnapDesk, DockDesk, SpotDesk, IslandDesk и новые программы — без поиска архивов и ручной распаковки.<br>
+  WinterDesk, PeekDesk, SnapDesk, DockDesk, SpotDesk, IslandDesk, CleanDesk и новые программы — без поиска архивов и ручной распаковки.<br>
   Бесплатно · без рекламы · без слежки · каждая программа работает и без HubDesk.
 </p>
 
@@ -57,6 +57,7 @@
 | <img src="docs/assets/apps/dockdesk.png" width="40"> | **[DockDesk](https://nikolinioff.github.io/DockDesk/)** | Док внизу экрана, как в macOS: любимые программы под рукой, значки растут под курсором |
 | <img src="docs/assets/apps/spotdesk.png" width="40"> | **[SpotDesk](https://nikolinioff.github.io/SpotDesk/)** | Поиск по <kbd>Alt</kbd>+<kbd>Space</kbd>, как Spotlight в macOS: программы, файлы, калькулятор и курсы валют |
 | <img src="docs/assets/apps/islanddesk.png" width="40"> | **[IslandDesk](https://nikolinioff.github.io/IslandDesk/)** | «Динамический остров» для Windows: музыка, громкость, таймер, загрузки и уведомления в живой пилюле вверху экрана |
+| <img src="docs/assets/apps/cleandesk.png" width="40"> | **[CleanDesk](https://nikolinioff.github.io/CleanDesk/)** | Порядок в «Загрузках» и очистка диска — с предпросмотром и отменой |
 
 > **HubDesk — надстройка, а не обязательная часть.** Каждую программу можно скачать и запустить отдельно, без HubDesk, а сам HubDesk можно удалить в любой момент — программы продолжат работать.
 
@@ -153,6 +154,13 @@
     <td>
       <b><a href="https://nikolinioff.github.io/IslandDesk/">IslandDesk</a></b> — «динамический остров» для Windows: музыка, громкость, таймер, загрузки и уведомления в живой пилюле вверху экрана.<br>
       <sub><a href="https://nikolinioff.github.io/IslandDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/IslandDesk">GitHub</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center"><a href="https://nikolinioff.github.io/CleanDesk/"><img src="docs/assets/apps/cleandesk.png" alt="CleanDesk" width="72"></a></td>
+    <td>
+      <b><a href="https://nikolinioff.github.io/CleanDesk/">CleanDesk</a></b> — порядок в «Загрузках» и очистка диска: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.<br>
+      <sub><a href="https://nikolinioff.github.io/CleanDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/CleanDesk">GitHub</a></sub>
     </td>
   </tr>
   <!-- Новая программа: скопируйте строку <tr>…</tr> выше и поменяйте значок, название, описание и ссылки. -->

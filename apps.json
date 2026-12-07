@@ -67,6 +67,16 @@
       "icon": "https://nikolinioff.github.io/IslandDesk/assets/icon-256.png",
       "description": "«Динамический остров» для Windows: музыка, громкость, таймер, загрузки и уведомления в живой пилюле вверху экрана.",
       "tagline": "«Динамический остров»: музыка, таймер, загрузки"
+    },
+    {
+      "id": "CleanDesk",
+      "status": "released",
+      "color": "#3DB88C",
+      "glyph": "Cl",
+      "site": "https://nikolinioff.github.io/CleanDesk/",
+      "icon": "https://nikolinioff.github.io/CleanDesk/assets/icon-256.png",
+      "description": "Порядок в «Загрузках» и очистка диска: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.",
+      "tagline": "Порядок в «Загрузках» и очистка диска"
     }
   ]
 }
