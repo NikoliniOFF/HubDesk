@@ -57,7 +57,7 @@
 | <img src="docs/assets/apps/dockdesk.png" width="40"> | **[DockDesk](https://nikolinioff.github.io/DockDesk/)** | Док внизу экрана, как в macOS: любимые программы под рукой, значки растут под курсором |
 | <img src="docs/assets/apps/spotdesk.png" width="40"> | **[SpotDesk](https://nikolinioff.github.io/SpotDesk/)** | Поиск по <kbd>Alt</kbd>+<kbd>Space</kbd>, как Spotlight в macOS: программы, файлы, калькулятор и курсы валют |
 | <img src="docs/assets/apps/islanddesk.png" width="40"> | **[IslandDesk](https://nikolinioff.github.io/IslandDesk/)** | «Динамический остров» для Windows: музыка, громкость, таймер, загрузки и уведомления в живой пилюле вверху экрана |
-| <img src="docs/assets/apps/cleandesk.png" width="40"> | **[CleanDesk](https://nikolinioff.github.io/CleanDesk/)** | Порядок в «Загрузках» и очистка диска — с предпросмотром и отменой |
+| <img src="docs/assets/apps/cleandesk.png" width="40"> | **[CleanDesk](https://nikolinioff.github.io/CleanDesk/)** | Порядок в «Загрузках», очистка диска и удаление программ — с предпросмотром и отменой |
 
 > **HubDesk — надстройка, а не обязательная часть.** Каждую программу можно скачать и запустить отдельно, без HubDesk, а сам HubDesk можно удалить в любой момент — программы продолжат работать.
 
