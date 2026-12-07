@@ -57,7 +57,7 @@
 | <img src="docs/assets/apps/dockdesk.png" width="40"> | **[DockDesk](https://nikolinioff.github.io/DockDesk/)** | Док внизу экрана, как в macOS: любимые программы под рукой, значки растут под курсором |
 | <img src="docs/assets/apps/spotdesk.png" width="40"> | **[SpotDesk](https://nikolinioff.github.io/SpotDesk/)** | Поиск по <kbd>Alt</kbd>+<kbd>Space</kbd>, как Spotlight в macOS: программы, файлы, калькулятор и курсы валют |
 | <img src="docs/assets/apps/islanddesk.png" width="40"> | **[IslandDesk](https://nikolinioff.github.io/IslandDesk/)** | «Динамический остров» для Windows: музыка, громкость, таймер, загрузки и уведомления в живой пилюле вверху экрана |
-| <img src="docs/assets/apps/cleandesk.png" width="40"> | **[CleanDesk](https://nikolinioff.github.io/CleanDesk/)** | Порядок в «Загрузках», очистка диска и удаление программ — с предпросмотром и отменой |
+| <img src="docs/assets/apps/cleandesk.png" width="40"> | **[CleanDesk](https://nikolinioff.github.io/CleanDesk/)** | Порядок в «Загрузках», очистка диска и обслуживание Windows — с предпросмотром и отменой |
 
 > **HubDesk — надстройка, а не обязательная часть.** Каждую программу можно скачать и запустить отдельно, без HubDesk, а сам HubDesk можно удалить в любой момент — программы продолжат работать.
 
@@ -159,7 +159,7 @@
   <tr>
     <td width="96" align="center"><a href="https://nikolinioff.github.io/CleanDesk/"><img src="docs/assets/apps/cleandesk.png" alt="CleanDesk" width="72"></a></td>
     <td>
-      <b><a href="https://nikolinioff.github.io/CleanDesk/">CleanDesk</a></b> — порядок в «Загрузках», очистка диска и удаление программ: раскладывает старые файлы по папкам, находит временные файлы и кэш, удаляет программы вместе с хвостами — с предпросмотром и отменой.<br>
+      <b><a href="https://nikolinioff.github.io/CleanDesk/">CleanDesk</a></b> — порядок в «Загрузках», очистка диска и обслуживание Windows: раскладывает старые файлы по папкам, находит временные файлы и кэш, удаляет программы вместе с хвостами — с предпросмотром и отменой.<br>
       <sub><a href="https://nikolinioff.github.io/CleanDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/CleanDesk">GitHub</a></sub>
     </td>
   </tr>
